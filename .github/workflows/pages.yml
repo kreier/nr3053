@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -31,6 +33,13 @@ jobs:
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+
+      - name: Generate /api/v1/status.json
+        uses: kreier/status-api/.github/actions/generate-status@main
+        with:
+          site_dir: 'site/dist'
+          build_type: 'python'
+          source_path: '.'
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
