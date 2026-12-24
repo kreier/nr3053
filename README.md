@@ -1,5 +1,8 @@
 # Viettel SDMC NR3053 — OpenWrt / ImmortalWrt Guide
 
+![GitHub License](https://img.shields.io/github/license/kreier/nr3053)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/nr3053)
+
 Documentation, hardware teardown photos, and flashing guides for installing **OpenWrt 24.10**, **ImmortalWrt 25.12**, or **KeeneticOS** on the **Viettel SDMC NR3053** Wi-Fi 6 (AX3000) router.
 
 > [!TIP]
